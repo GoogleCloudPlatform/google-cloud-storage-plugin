@@ -17,7 +17,7 @@ description: >-
   Bigtable, Firestore).
 license: Apache-2.0
 metadata:
-  version: v7
+  version: v9
   publisher: google
   tags: "gcs, storage, cloud-storage, buckets, objects"
   category: storage
@@ -45,8 +45,8 @@ Before running `gcloud storage` or `curl` in a shell, check your available tools
 for the `cloud-storage` MCP server (either the local
 [MCP Toolbox](references/mcp-usage.md) or the Google-hosted remote Cloud Storage
 MCP server). **Whenever a `cloud-storage` MCP tool covers the requested
-operation, call the MCP tool directly instead of shelling out to `gcloud
-storage` or `curl`.**
+operation, call the MCP tool directly instead of shelling out to
+`gcloud storage` or `curl`.**
 
 **Why MCP first:** MCP tools are built for agents. Each operation is a single
 direct call, so it runs faster than starting a new `gcloud` command every time,
@@ -253,8 +253,8 @@ Toolbox (`cloud-storage`), read [MCP Usage](references/mcp-usage.md). When a
     [Routing to Specialized Cloud Storage Skills](#routing-to-specialized-cloud-storage-skills)).
     The options below create a basic default bucket.
 
-    Using MCP: call `cloud-storage:create_bucket` (for example with `name:
-    "my-bucket"` and `location: "us-central1"`).
+    Using MCP: call `cloud-storage:create_bucket` (for example with
+    `name: "my-bucket"` and `location: "us-central1"`).
 
     Using the gcloud CLI:
 
@@ -359,7 +359,9 @@ Toolbox (`cloud-storage`), read [MCP Usage](references/mcp-usage.md). When a
 
 -   [High-Performance Storage](references/high-performance-storage.md): Rapid
     Bucket, Rapid Cache (Anywhere Cache), and hierarchical namespace for AI/ML,
-    analytics, and other performance-critical workloads.
+    analytics, and other performance-critical workloads. For advanced Rapid
+    Bucket design, streaming, and tuning, route to the
+    `google-cloud-storage-rapid-bucket-architect` skill.
 
 -   [Cloud Storage FUSE](references/gcsfuse.md): Installing Cloud Storage FUSE,
     mounting buckets, file operations, POSIX semantics and limitations (locking,
